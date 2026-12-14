@@ -1,0 +1,9 @@
+{
+  "appId": "com.eq32.analog",
+  "appName": "EQ32 Analog",
+  "webDir": "www",
+  "backgroundColor": "#0a0e11",
+  "server": {
+    "androidScheme": "https"
+  }
+}

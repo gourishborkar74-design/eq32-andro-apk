@@ -1,0 +1,9 @@
+{
+  "appId": "com.eq32.digital",
+  "appName": "EQ32 Digital",
+  "webDir": "www",
+  "backgroundColor": "#0a0e11",
+  "server": {
+    "androidScheme": "https"
+  }
+}
